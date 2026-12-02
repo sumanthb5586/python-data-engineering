@@ -1,0 +1,6 @@
+order_id,customer,product,quantity,price,total_amount
+101,John,LAPTOP,1,800.0,800.0
+102,David,MOUSE,2,25.0,50.0
+103,Sarah,KEYBOARD,1,50.0,50.0
+104,James,MONITOR,2,200.0,400.0
+105,Emma,HEADPHONES,3,40.0,120.0
