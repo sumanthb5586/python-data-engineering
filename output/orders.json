@@ -1,0 +1,42 @@
+[
+    {
+        "order_id": "101",
+        "customer": "John",
+        "product": "LAPTOP",
+        "quantity": 1,
+        "price": 800.0,
+        "total_amount": 800.0
+    },
+    {
+        "order_id": "102",
+        "customer": "David",
+        "product": "MOUSE",
+        "quantity": 2,
+        "price": 25.0,
+        "total_amount": 50.0
+    },
+    {
+        "order_id": "103",
+        "customer": "Sarah",
+        "product": "KEYBOARD",
+        "quantity": 1,
+        "price": 50.0,
+        "total_amount": 50.0
+    },
+    {
+        "order_id": "104",
+        "customer": "James",
+        "product": "MONITOR",
+        "quantity": 2,
+        "price": 200.0,
+        "total_amount": 400.0
+    },
+    {
+        "order_id": "105",
+        "customer": "Emma",
+        "product": "HEADPHONES",
+        "quantity": 3,
+        "price": 40.0,
+        "total_amount": 120.0
+    }
+]
